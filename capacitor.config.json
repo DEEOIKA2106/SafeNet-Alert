@@ -1,0 +1,6 @@
+{
+  "appId": "com.safenet.app",
+  "appName": "SafeNet",
+  "webDir": "build",
+  "bundledWebRuntime": false
+}
